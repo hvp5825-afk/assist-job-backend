@@ -1,0 +1,7 @@
+django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+google-genai==2.6.0
+python-dotenv==1.2.2
+djangorestframework-simplejwt==5.5.0
+whitenoise==6.6.0
